@@ -1,0 +1,27 @@
+{
+  "model": "/content/drive/MyDrive/hallucination/models/llava-v1.5-7b",
+  "args": [
+    "--model",
+    "llava-1.5",
+    "--data-path",
+    "/content/drive/MyDrive/hallucination/coco2014/val2014",
+    "--dataset",
+    "coco",
+    "--pope-type",
+    "random",
+    "--exp_folder",
+    "random",
+    "--svc-ratio",
+    "0.06",
+    "--crc-lambda",
+    "0.10",
+    "--svc",
+    "--crc",
+    "--seed",
+    "1994",
+    "--batch-size",
+    "1"
+  ],
+  "full": true,
+  "config_hash": "f112de882e31171a105f0d3f69d9e6e8700a40149f0944f4b507d3a41789e492"
+}

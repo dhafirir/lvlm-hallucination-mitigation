@@ -1,0 +1,17 @@
+{
+  "method": "PTI",
+  "revision": "local copy",
+  "model": "/content/drive/MyDrive/hallucination/models/llava-v1.5-7b",
+  "images": "/content/drive/MyDrive/hallucination/coco2014/val2014",
+  "seed": 1994,
+  "full": true,
+  "device": "0",
+  "runtime": "colab",
+  "worker": "/content/hallucination/envs/pti/bin/python",
+  "utc": "2026-12-15T13:22:24.310334+00:00",
+  "gpu": "NVIDIA L4",
+  "gpu_memory_gib": 22.03,
+  "python": "3.11.18 (main, Oct 26 2026, 11:35:17) [GCC 15.3.0]",
+  "torch": "2.15.0+cu132",
+  "transformers": "4.57.1"
+}

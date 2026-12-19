@@ -1,0 +1,17 @@
+{
+  "method": "OTT",
+  "revision": "local copy",
+  "model": "/content/drive/MyDrive/hallucination/models/llava-v1.5-7b",
+  "images": "/content/drive/MyDrive/hallucination/coco2014/val2014",
+  "seed": 1994,
+  "full": true,
+  "device": "0",
+  "runtime": "colab",
+  "worker": "/content/hallucination/envs/ott/bin/python",
+  "utc": "2026-12-15T02:59:22.431468+00:00",
+  "gpu": "NVIDIA L4",
+  "gpu_memory_gib": 22.03,
+  "python": "3.10.14 | packaged by conda-forge | (main, Mar 20 2024, 12:45:18) [GCC 12.3.0]",
+  "torch": "2.4.1+cu121",
+  "transformers": "4.37.0"
+}

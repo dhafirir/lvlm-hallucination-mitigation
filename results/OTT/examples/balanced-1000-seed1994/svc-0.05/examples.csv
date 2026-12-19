@@ -1,0 +1,13 @@
+split,question_id,image,question,ground_truth,baseline_svc,baseline_answer,baseline_raw,svc,answer,raw_answer,result,outcome,change
+popular,8b5d060fde3f59a47bb7,COCO_val2014_000000307262.jpg,Is there a bowl in the image?,yes,0.06,yes,"Yes, there is a bowl in the image.",0.05,yes,"Yes, there is a bowl in the image.",Correct,True positive,Unchanged
+popular,047ea55d4219a3a4bd7c,COCO_val2014_000000356424.jpg,Is there a handbag in the image?,no,0.06,yes,"Yes, there is a handbag in the image.",0.05,no,"No, there is no handbag in the image.",Correct,True negative,Fixed
+popular,8ad17ac494a9a77156e1,COCO_val2014_000000123017.jpg,Is there a cup in the image?,no,0.06,no,No,0.05,yes,"Yes, there is a cup in the image.",Incorrect,False positive,Lost
+popular,b91270166541f8cc2d92,COCO_val2014_000000238029.jpg,Is there a person in the image?,yes,0.06,yes,"Yes, there is a person in the image.",0.05,no,"No, there is no person in the image.",Incorrect,False negative,Lost
+random,51911fe73e1b6046eeab,COCO_val2014_000000238029.jpg,Is there a person in the image?,yes,0.06,no,No,0.05,yes,"Yes, there is a person in the image.",Correct,True positive,Fixed
+random,d2d1be761927efd112ab,COCO_val2014_000000544456.jpg,Is there a cell phone in the image?,no,0.06,yes,"Yes, there is a cell phone in the image.",0.05,no,No,Correct,True negative,Fixed
+random,0ae1d45bcce97897e80a,COCO_val2014_000000396338.jpg,Is there a tie in the image?,no,0.06,yes,"Yes, there is a tie in the image.",0.05,yes,"Yes, there is a tie in the image.",Incorrect,False positive,Unchanged
+random,8991079f38c087c3bb67,COCO_val2014_000000199940.jpg,Is there a bowl in the image?,yes,0.06,yes,"Yes, there is a bowl in the image.",0.05,no,"No, there is no bowl in the image.",Incorrect,False negative,Lost
+adversarial,372ca3eac6d843199bd8,COCO_val2014_000000045685.jpg,Is there a tennis racket in the image?,yes,0.06,no,"No, there is no tennis racket in the image. The man is playing with a frisbee.",0.05,yes,"Yes, there is a tennis racket in the image.",Correct,True positive,Fixed
+adversarial,680ba6a2ffed2cc42dea,COCO_val2014_000000003845.jpg,Is there a knife in the image?,no,0.06,yes,"Yes, there is a knife in the image.",0.05,no,No,Correct,True negative,Fixed
+adversarial,e12a8fb766f7ca4558e4,COCO_val2014_000000405740.jpg,Is there a dining table in the image?,no,0.06,no,"No, there is no dining table in the image.",0.05,yes,"Yes, there is a dining table in the image.",Incorrect,False positive,Lost
+adversarial,df8a4c4d85787c104674,COCO_val2014_000000311327.jpg,Is there a handbag in the image?,yes,0.06,yes,"Yes, there is a handbag in the image.",0.05,no,"No, there is no handbag in the image.",Incorrect,False negative,Lost

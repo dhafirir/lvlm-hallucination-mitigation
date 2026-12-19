@@ -1,0 +1,9 @@
+{
+    "path": "/content/drive/MyDrive/hallucination/results/PTI/checkpoints/experiment-01/full/captions.jsonl",
+    "sha256": "662dd608199c382f845cbc8c2494aaf2555ff1acf9e19382057790b830bc0034",
+    "cache_id": "97099e3406a6f56d8712",
+    "evaluator_sha256": "a8c3eac4f6e1e979a6eac822912e2e1ab19e7f180893f8cb2ec5d78546b2212b",
+    "number_of_captions": 500,
+    "elapsed_seconds": 906,
+    "scores": "/content/drive/MyDrive/hallucination/results/PTI/chair_evaluations/experiment-01/662dd608199c382f845c_97099e3406a6f56d8712/scores.json"
+}
